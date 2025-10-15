@@ -6,6 +6,8 @@
 `sudo apt install git`
 
 ## Fetch repository
+Setup an ssh key for Github following this guide: [Generate an SSH Key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+
 `git clone git@github.com:Sprayer115/CloudAppDev.git` \
 `cd CloudAppDev` 
 
