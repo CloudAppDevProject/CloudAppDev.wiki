@@ -18,3 +18,6 @@ Link To the Repo:  https://github.com/Sprayer115/CloudAppDev
 - **Node.js** (Server-seitige JavaScript Runtime)
 - **Browser** (Client-seitige Ausführung für React-Komponenten)
 - **SQLite** (Datenbank via better-sqlite3, erweiterbar mit steigender Komplexität)
+
+## System context diagram
+<img width="912" height="712" alt="system-context-diagram" src="https://github.com/user-attachments/assets/24a72c6c-e271-432a-8a30-fafc75deadb1" />
