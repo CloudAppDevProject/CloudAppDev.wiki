@@ -21,3 +21,6 @@ Link To the Repo:  https://github.com/Sprayer115/CloudAppDev
 
 ## System context diagram
 [[https://github.com/Sprayer115/CloudAppDev/blob/master/docs/system-context-diagram.drawio.svg]]
+
+## Bounded Context & Domain Model
+[[https://github.com/Sprayer115/CloudAppDev/blob/master/docs/domain-model.drawio.svg]]
