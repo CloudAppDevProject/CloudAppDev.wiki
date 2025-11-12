@@ -20,4 +20,4 @@ Link To the Repo:  https://github.com/Sprayer115/CloudAppDev
 - **SQLite** (Datenbank via better-sqlite3, erweiterbar mit steigender Komplexität)
 
 ## System context diagram
-<img width="912" height="712" alt="system-context-diagram" src="https://github.com/user-attachments/assets/24a72c6c-e271-432a-8a30-fafc75deadb1" />
+[[https://github.com/Sprayer115/CloudAppDev/blob/master/docs/system-context-diagram.drawio.svg]]
