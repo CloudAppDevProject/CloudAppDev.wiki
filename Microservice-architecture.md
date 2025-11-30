@@ -1,2 +1,1 @@
-<img alt="CloudAppDev microp drawio" src="https://github.com/user-attachments/assets/7ca2da4f-650b-42b4-a286-0f69baa2259f" />
-
+[[https://github.com/Sprayer115/CloudAppDev/blob/master/docs/Micro-Architektur.drawio.svg]]
