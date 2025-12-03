@@ -1,1 +1,1 @@
-[[https://github.com/Sprayer115/CloudAppDev/blob/master/docs/Micro-Architektur.drawio.svg]]
+[[https://github.com/Sprayer115/CloudAppDev/blob/master/docs/Presentation/Micro-Architektur.drawio.svg]]
