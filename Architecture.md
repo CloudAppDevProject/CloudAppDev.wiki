@@ -20,7 +20,7 @@ Link To the Repo:  https://github.com/Sprayer115/CloudAppDev
 - **SQLite** (Datenbank via better-sqlite3, erweiterbar mit steigender Komplexität)
 
 ## System context diagram
-[[https://github.com/Sprayer115/CloudAppDev/blob/master/docs/system-context-diagram.drawio.svg]]
+[[https://github.com/Sprayer115/CloudAppDev/blob/master/docs/Presentation/system-context-diagram.drawio.svg]]
 
 ## Bounded Context & Domain Model
-[[https://github.com/Sprayer115/CloudAppDev/blob/master/docs/domain-model.drawio.svg]]
+[[https://github.com/Sprayer115/CloudAppDev/blob/master/docs/Presentation/domain-model.drawio.svg]]
