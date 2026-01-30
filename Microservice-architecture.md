@@ -1,1 +1,1 @@
-[[https://github.com/Sprayer115/CloudAppDev/blob/master/docs/microservice_architecture.drawio.svg]]
+[[https://github.com/Sprayer115/CloudAppDev/blob/develop/docs/microservice_architecture.drawio.svg]]
